@@ -1,0 +1,388 @@
+[
+  {
+    "source": "Séduction Numérique.md",
+    "nb_fiches": 6,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "03-apps/profil-et-photos.md",
+        "titre": "Réussir ses photos de profil",
+        "niveau": "moyen",
+        "sources": [],
+        "vigilance": "« réponse neurophysiologique d'approche » : formulation forte, non vérifiable"
+      },
+      {
+        "index": 2,
+        "cible": "03-apps/bio-du-profil.md",
+        "titre": "Écrire une bio qui donne envie de répondre",
+        "niveau": "moyen",
+        "sources": [],
+        "vigilance": null
+      },
+      {
+        "index": 3,
+        "cible": "03-apps/premiers-messages.md",
+        "titre": "Écrire un premier message",
+        "niveau": "moyen",
+        "sources": [],
+        "vigilance": "chiffres (8 à 10 mots) non vérifiables"
+      },
+      {
+        "index": 4,
+        "cible": "03-apps/entretenir-la-conversation.md",
+        "titre": "Entretenir la conversation",
+        "niveau": "moyen",
+        "sources": [],
+        "vigilance": null
+      },
+      {
+        "index": 5,
+        "cible": "03-apps/rythme-et-passage-au-date.md",
+        "titre": "Passer de l'app au premier rendez-vous",
+        "niveau": "moyen",
+        "sources": [
+          "théorie de la commutation modale",
+          "modèle hyperpersonnel"
+        ],
+        "vigilance": "fenêtre 15-25 messages / 2-3 semaines : repère, pas une règle"
+      },
+      {
+        "index": 6,
+        "cible": "03-apps/fatigue-des-apps.md",
+        "titre": "Éviter la fatigue des apps et la comparaison permanente",
+        "niveau": "moyen",
+        "sources": [],
+        "vigilance": null
+      }
+    ]
+  },
+  {
+    "source": "Art de Séduire.md",
+    "nb_fiches": 6,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "04-dates/premier-date.md",
+        "titre": "Préparer et organiser un premier rendez-vous",
+        "niveau": "moyen",
+        "sources": [
+          "Eastwick, Finkel (préférences déclarées)",
+          "cognition incarnée"
+        ],
+        "vigilance": "« arriver en premier… stimule subconsciemment son attrait » et posture expansive : relève de la tactique, preuve fragile"
+      },
+      {
+        "index": 2,
+        "cible": "04-dates/attitude-pendant-le-date.md",
+        "titre": "Se comporter pendant le premier date",
+        "niveau": "moyen",
+        "sources": [
+          "Mark Manson",
+          "Erich Fromm"
+        ],
+        "vigilance": "Manson « frôle la tactique » : lire « ancrage interne » comme honnêteté, pas comme posture"
+      },
+      {
+        "index": 3,
+        "cible": "04-dates/lire-les-signaux.md",
+        "titre": "Lire les signes d'intérêt mutuel sans se faire de films",
+        "niveau": "fort",
+        "sources": [
+          "Eastwick",
+          "Finkel",
+          "Tidwell"
+        ],
+        "vigilance": null
+      },
+      {
+        "index": 4,
+        "cible": "04-dates/consentement.md",
+        "titre": "Comprendre et respecter le consentement",
+        "niveau": "moyen",
+        "sources": [
+          "consentement affirmatif",
+          "théorie des erreurs de communication"
+        ],
+        "vigilance": null
+      },
+      {
+        "index": 5,
+        "cible": "04-dates/gerer-un-refus.md",
+        "titre": "Gérer un refus ou une absence de réponse avec respect",
+        "niveau": "moyen",
+        "sources": [
+          "Mark Manson",
+          "sensibilité au rejet"
+        ],
+        "vigilance": null
+      },
+      {
+        "index": 6,
+        "cible": "04-dates/conclure-et-donner-suite.md",
+        "titre": "Conclure un date et donner suite",
+        "niveau": "moyen",
+        "sources": [
+          "Mark Manson (polarisation)"
+        ],
+        "vigilance": "« polarisation » : lire comme clarté d'intention, pas comme test"
+      }
+    ]
+  },
+  {
+    "source": "Apaiser les tensions.md",
+    "nb_fiches": 1,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "02-communication/apaiser-les-tensions.md",
+        "titre": "Gérer un malentendu ou un moment de tension",
+        "niveau": "moyen",
+        "sources": [
+          "Thomas Gordon"
+        ],
+        "vigilance": "exemples issus d'un contexte professionnel"
+      }
+    ]
+  },
+  {
+    "source": "Art de l'Intimité.md",
+    "nb_fiches": 1,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "01-attachement/creer-intimite.md",
+        "titre": "Créer de la proximité en se dévoilant progressivement",
+        "niveau": "fort",
+        "sources": [
+          "Altman & Taylor",
+          "Reis & Shaver",
+          "Arthur Aron"
+        ],
+        "vigilance": null
+      }
+    ]
+  },
+  {
+    "source": "Communication bienveillante.md",
+    "nb_fiches": 1,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "02-communication/cnv.md",
+        "titre": "Exprimer un besoin ou un désaccord sans accuser (CNV)",
+        "niveau": "moyen",
+        "sources": [
+          "Marshall Rosenberg",
+          "Thomas Gordon"
+        ],
+        "vigilance": "exemples issus d'un contexte professionnel"
+      }
+    ]
+  },
+  {
+    "source": "Construire la confiance.md",
+    "nb_fiches": 1,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "01-attachement/construire-la-confiance.md",
+        "titre": "Construire la confiance sans se précipiter",
+        "niveau": "moyen",
+        "sources": [
+          "Altman & Taylor",
+          "Reis & Shaver",
+          "Moser"
+        ],
+        "vigilance": null
+      }
+    ]
+  },
+  {
+    "source": "Empathie et Connexion.md",
+    "nb_fiches": 1,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "02-communication/faire-sentir-compris.md",
+        "titre": "Faire sentir à l'autre qu'il est compris et pris en compte",
+        "niveau": "moyen",
+        "sources": [
+          "Reis & Shaver",
+          "Carl Rogers",
+          "modèle A.R.E."
+        ],
+        "vigilance": null
+      }
+    ]
+  },
+  {
+    "source": "L'art de reformuler.md",
+    "nb_fiches": 1,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "02-communication/reformuler.md",
+        "titre": "Reformuler pour montrer qu'on a compris",
+        "niveau": "moyen",
+        "sources": [
+          "Carl Rogers",
+          "Thomas Gordon"
+        ],
+        "vigilance": "exemples issus d'un contexte professionnel"
+      }
+    ]
+  },
+  {
+    "source": "L'art de se confier.md",
+    "nb_fiches": 1,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "01-attachement/questions-qui-rapprochent.md",
+        "titre": "Poser des questions qui rapprochent (type les 36 questions)",
+        "niveau": "fort",
+        "sources": [
+          "Arthur Aron",
+          "Altman & Taylor",
+          "Reis & Shaver"
+        ],
+        "vigilance": null
+      }
+    ]
+  },
+  {
+    "source": "L'Art du Questionnement.md",
+    "nb_fiches": 1,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "02-communication/questions-ouvertes.md",
+        "titre": "Poser de bonnes questions ouvertes",
+        "niveau": "moyen",
+        "sources": [],
+        "vigilance": "exemples issus d'un contexte professionnel"
+      }
+    ]
+  },
+  {
+    "source": "L'Écoute Active.md",
+    "nb_fiches": 1,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "02-communication/ecoute-active.md",
+        "titre": "Écouter vraiment l'autre (écoute active)",
+        "niveau": "moyen",
+        "sources": [
+          "Carl Rogers",
+          "Thomas Gordon"
+        ],
+        "vigilance": null
+      }
+    ]
+  },
+  {
+    "source": "propre Style d'attachement.md",
+    "nb_fiches": 1,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "01-attachement/mon-style-attachement.md",
+        "titre": "Reconnaître son propre style d'attachement",
+        "niveau": "fort",
+        "sources": [
+          "théorie de l'attachement",
+          "échelle ECR-R"
+        ],
+        "vigilance": null
+      }
+    ]
+  },
+  {
+    "source": "Styles d'attachement.md",
+    "nb_fiches": 1,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "01-attachement/style-attachement-de-l-autre.md",
+        "titre": "Reconnaître le style d'attachement de l'autre",
+        "niveau": "fort",
+        "sources": [
+          "théorie de l'attachement",
+          "modèle A.R.E.",
+          "questionnaire d'Arthur Aron"
+        ],
+        "vigilance": "ne pas « diagnostiquer » l'autre ; style = continuum"
+      }
+    ]
+  },
+  {
+    "source": "Confiance et Relations.md",
+    "nb_fiches": 6,
+    "fiches": [
+      {
+        "index": 1,
+        "cible": "05-soi/confiance-en-soi.md",
+        "titre": "Construire une confiance en soi réaliste",
+        "niveau": "fort",
+        "sources": [
+          "Albert Bandura"
+        ],
+        "vigilance": null
+      },
+      {
+        "index": 2,
+        "cible": "05-soi/vulnerabilite.md",
+        "titre": "Assumer sa vulnérabilité sans se mettre en danger",
+        "niveau": "moyen",
+        "sources": [],
+        "vigilance": null
+      },
+      {
+        "index": 3,
+        "cible": "05-soi/authenticite.md",
+        "titre": "Être authentique plutôt que jouer un rôle",
+        "niveau": "faible",
+        "sources": [],
+        "vigilance": null
+      },
+      {
+        "index": 4,
+        "cible": "05-soi/gerer-le-rejet.md",
+        "titre": "Gérer le rejet sans le prendre pour une valeur personnelle",
+        "niveau": "moyen",
+        "sources": [
+          "théorie du sociomètre",
+          "sensibilité au rejet"
+        ],
+        "vigilance": "« Rejection Therapy » : pratique populaire, peu étayée"
+      },
+      {
+        "index": 5,
+        "cible": "05-soi/auto-compassion.md",
+        "titre": "S'accepter avec bienveillance (auto-compassion)",
+        "niveau": "fort",
+        "sources": [
+          "Kristin Neff"
+        ],
+        "vigilance": null
+      },
+      {
+        "index": 6,
+        "cible": "05-soi/ce-que-je-cherche.md",
+        "titre": "Définir ce qu'on cherche vraiment dans une relation",
+        "niveau": "moyen",
+        "sources": [
+          "modèle ATTUNE"
+        ],
+        "vigilance": null
+      }
+    ]
+  },
+  {
+    "source": "Note de Synthèse _ L'Écosystème Stéphane Édouard — Théories, Modèles Comportementaux, Structure Économique et Controverses.md",
+    "exclure": true,
+    "raison": "contenu essentialiste / manosphère (polarité H/F « pur », « mentir vrai », piège du confident, propos sur le consentement), contraire à 00-principes.md",
+    "fiches": []
+  }
+]

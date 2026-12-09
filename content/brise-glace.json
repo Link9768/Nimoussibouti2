@@ -1,0 +1,332 @@
+[
+  {
+    "id": "bg-01",
+    "texte": "Ton doggo sur la troisième photo a l'air d'avoir pris le contrôle complet de la balade !",
+    "categorie": "ouvrir",
+    "niveau": 1,
+    "contexte": "profil",
+    "source": {
+      "fiche": "03-apps/profil-et-photos",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-02",
+    "texte": "Superbe cadrage sur ta photo en randonnée, c'était dans quelle région ?",
+    "categorie": "ouvrir",
+    "niveau": 1,
+    "contexte": "profil",
+    "source": {
+      "fiche": "03-apps/profil-et-photos",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-03",
+    "texte": "Ce plat sur ta 3ème photo a l'air incroyable, c'est fait maison ou une bonne adresse ?",
+    "categorie": "ouvrir",
+    "niveau": 1,
+    "contexte": "profil",
+    "source": {
+      "fiche": "03-apps/premiers-messages",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-04",
+    "texte": "J'ai vu que tu aimais la randonnée, c'était dans quel coin ta photo en montagne ?",
+    "categorie": "ouvrir",
+    "niveau": 1,
+    "contexte": "profil",
+    "source": {
+      "fiche": "03-apps/premiers-messages",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-05",
+    "texte": "Toujours en quête du meilleur espresso de la ville. Quel est ton café refuge du dimanche ?",
+    "categorie": "ouvrir",
+    "niveau": 1,
+    "contexte": "bio",
+    "source": {
+      "fiche": "03-apps/bio-du-profil",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-06",
+    "texte": "Passionné par les roadtrips et les romans policiers. Team lecture au calme ou randonnée en montagne ?",
+    "categorie": "ouvrir",
+    "niveau": 1,
+    "contexte": "bio",
+    "source": {
+      "fiche": "03-apps/bio-du-profil",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-07",
+    "texte": "C'est une super anecdote ! Et de ton côté, comment tu as découvert cette passion ?",
+    "categorie": "relancer",
+    "niveau": 1,
+    "contexte": "app",
+    "source": {
+      "fiche": "03-apps/entretenir-la-conversation",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-08",
+    "texte": "Je suis plutôt team café du matin, et toi tu es plutôt lève-tôt ou couche-tard ?",
+    "categorie": "relancer",
+    "niveau": 1,
+    "contexte": "app",
+    "source": {
+      "fiche": "03-apps/entretenir-la-conversation",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-09",
+    "texte": "Si vous pouviez vous réveiller demain matin avec une qualité ou une capacité supplémentaire, que serait-ce ?",
+    "categorie": "approfondir",
+    "niveau": 1,
+    "contexte": "conversation",
+    "source": {
+      "fiche": "01-attachement/questions-qui-rapprochent",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-10",
+    "texte": "De quoi êtes-vous le plus reconnaissant(e) dans votre vie et qu'est-ce qui constituerait une journée parfaite pour vous ?",
+    "categorie": "approfondir",
+    "niveau": 2,
+    "contexte": "conversation",
+    "source": {
+      "fiche": "01-attachement/questions-qui-rapprochent",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-11",
+    "texte": "Si nous devions devenir plus intimes, qu'est-ce qu'il serait important que je sache sur vous ?",
+    "categorie": "approfondir",
+    "niveau": 3,
+    "contexte": "conversation",
+    "source": {
+      "fiche": "01-attachement/questions-qui-rapprochent",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-12",
+    "texte": "Si vous deviez mourir ce soir sans pouvoir communiquer, que regretteriez-vous le plus de ne pas avoir dit à quelqu'un ?",
+    "categorie": "approfondir",
+    "niveau": 4,
+    "contexte": "conversation",
+    "source": {
+      "fiche": "01-attachement/questions-qui-rapprochent",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-13",
+    "texte": "Si je pouvais me réveiller demain avec une qualité ou une capacité supplémentaire, j'aimerais être capable de mieux gérer mes inquiétudes",
+    "categorie": "approfondir",
+    "niveau": 2,
+    "contexte": "conversation",
+    "source": {
+      "fiche": "01-attachement/creer-intimite",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-14",
+    "texte": "J'aimerais qu'on prenne un moment pour se poser quelques questions plus personnelles et découvrir des choses qu'on ne s'est encore jamais dites",
+    "categorie": "approfondir",
+    "niveau": 2,
+    "contexte": "conversation",
+    "source": {
+      "fiche": "01-attachement/creer-intimite",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-15",
+    "texte": "J'aime beaucoup nos échanges ! Ça te dirait de poursuivre la discussion autour d'un café la semaine prochaine ?",
+    "categorie": "proposer-un-date",
+    "niveau": 1,
+    "contexte": "app",
+    "source": {
+      "fiche": "03-apps/rythme-et-passage-au-date",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-16",
+    "texte": "Je trouve plus sympa de voir si le courant passe en vrai. Es-tu libre jeudi vers 18h pour un verre ?",
+    "categorie": "proposer-un-date",
+    "niveau": 1,
+    "contexte": "app",
+    "source": {
+      "fiche": "03-apps/rythme-et-passage-au-date",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-17",
+    "texte": "On se rejoint dans ce petit café sympa à 18h ? Ça nous permettra de discuter tranquillement autour d'un verre.",
+    "categorie": "proposer-un-date",
+    "niveau": 1,
+    "contexte": "app",
+    "source": {
+      "fiche": "04-dates/premier-date",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-18",
+    "texte": "C'est très intéressant ta vision des choses. Qu'est-ce qui t'a amené à faire ce choix ?",
+    "categorie": "pendant-le-date",
+    "niveau": 1,
+    "contexte": "date",
+    "source": {
+      "fiche": "04-dates/attitude-pendant-le-date",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-19",
+    "texte": "Pour être tout à fait honnête, je suis toujours un peu intimidé les cinq premières minutes, mais je suis ravi d'être là avec toi.",
+    "categorie": "pendant-le-date",
+    "niveau": 1,
+    "contexte": "date",
+    "source": {
+      "fiche": "04-dates/attitude-pendant-le-date",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-20",
+    "texte": "J'ai l'impression qu'on est vraiment sur la même longueur d'onde sur ce sujet, tu le ressens aussi ?",
+    "categorie": "pendant-le-date",
+    "niveau": 1,
+    "contexte": "date",
+    "source": {
+      "fiche": "04-dates/lire-les-signaux",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-21",
+    "texte": "C'est particulièrement fluide de discuter avec toi ce soir.",
+    "categorie": "pendant-le-date",
+    "niveau": 1,
+    "contexte": "date",
+    "source": {
+      "fiche": "04-dates/lire-les-signaux",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-22",
+    "texte": "Est-ce que tu es à l'aise si je m'assois à côté de toi ?",
+    "categorie": "consentement",
+    "niveau": 1,
+    "contexte": "date",
+    "source": {
+      "fiche": "04-dates/consentement",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-23",
+    "texte": "J'aimerais t'embrasser, est-ce que ça te fait envie aussi ?",
+    "categorie": "consentement",
+    "niveau": 1,
+    "contexte": "date",
+    "source": {
+      "fiche": "04-dates/consentement",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-24",
+    "texte": "Dis-moi franchement si tu préfères qu'on s'arrête là, ta sérénité est ma priorité.",
+    "categorie": "consentement",
+    "niveau": 1,
+    "contexte": "date",
+    "source": {
+      "fiche": "04-dates/consentement",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-25",
+    "texte": "J'ai vraiment passé une très belle soirée avec toi. J'aimerais beaucoup qu'on se revoie la semaine prochaine si ça te dit !",
+    "categorie": "apres-le-date",
+    "niveau": 1,
+    "contexte": "apres-date",
+    "source": {
+      "fiche": "04-dates/conclure-et-donner-suite",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-26",
+    "texte": "Merci encore pour ce moment ! Fais-moi signe quand tu auras des disponibilités ces prochains jours.",
+    "categorie": "apres-le-date",
+    "niveau": 1,
+    "contexte": "apres-date",
+    "source": {
+      "fiche": "04-dates/conclure-et-donner-suite",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-27",
+    "texte": "Merci pour nos échanges ! Je sens que nous ne recherchons pas la même chose, je te souhaite une belle continuation.",
+    "categorie": "clore-poliment",
+    "niveau": 1,
+    "contexte": "app",
+    "source": {
+      "fiche": "03-apps/fatigue-des-apps",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-28",
+    "texte": "Merci encore pour cette rencontre ! Pour être tout à fait franc, je n'ai pas ressenti la petite étincelle amoureuse de mon côté, mais je te souhaite vraiment le meilleur pour la suite.",
+    "categorie": "clore-poliment",
+    "niveau": 1,
+    "contexte": "apres-date",
+    "source": {
+      "fiche": "04-dates/conclure-et-donner-suite",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-29",
+    "texte": "Merci beaucoup pour ta franchise ! J'ai apprécié notre rencontre et je te souhaite une excellente suite.",
+    "categorie": "clore-poliment",
+    "niveau": 1,
+    "contexte": "apres-date",
+    "source": {
+      "fiche": "04-dates/gerer-un-refus",
+      "section": "Exemples de phrases"
+    }
+  },
+  {
+    "id": "bg-30",
+    "texte": "Je comprends tout à fait. Pas de souci du tout, bonne continuation à toi !",
+    "categorie": "clore-poliment",
+    "niveau": 1,
+    "contexte": "apres-date",
+    "source": {
+      "fiche": "04-dates/gerer-un-refus",
+      "section": "Exemples de phrases"
+    }
+  }
+]

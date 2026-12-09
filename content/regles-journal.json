@@ -1,0 +1,52 @@
+[
+  {
+    "id": "equilibre",
+    "portee": "journal",
+    "texte": "Équilibre des échanges : compare le nombre de mots et de questions des deux côtés.",
+    "source": {
+      "fiche": "03-apps/entretenir-la-conversation",
+      "section": "À faire",
+      "extrait": "Équilibrer le volume de messages et la longueur des réponses"
+    }
+  },
+  {
+    "id": "relances",
+    "portee": "journal",
+    "texte": "Plusieurs messages de ta part sans réponse : laisse du temps.",
+    "source": {
+      "fiche": "04-dates/gerer-un-refus",
+      "section": "À éviter",
+      "extrait": "Relancer de manière répétée ou réclamer des explications détaillées"
+    }
+  },
+  {
+    "id": "fenetre",
+    "portee": "journal",
+    "texte": "Les échanges durent : propose un café ?",
+    "source": {
+      "fiche": "03-apps/rythme-et-passage-au-date",
+      "section": "À faire",
+      "extrait": "Proposer une rencontre réelle après environ 15 à 25 messages réciproques ou 1 à 2 semaines d'échange"
+    }
+  },
+  {
+    "id": "simultanees",
+    "portee": "journal",
+    "texte": "Plus de 3 conversations en cours : rappel « 2 à 3 personnes au maximum ».",
+    "source": {
+      "fiche": "03-apps/fatigue-des-apps",
+      "section": "À faire",
+      "extrait": "Limiter vos conversations simultanées à un petit nombre (2 à 3 personnes au maximum)"
+    }
+  },
+  {
+    "id": "reussites",
+    "portee": "journal",
+    "texte": "Carnet des réussites : 1 à 3 actions réussies par jour.",
+    "source": {
+      "fiche": "05-soi/confiance-en-soi",
+      "section": "À faire",
+      "extrait": "Tenir un carnet des réussites"
+    }
+  }
+]

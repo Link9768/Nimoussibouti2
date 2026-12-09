@@ -1,0 +1,27 @@
+{
+  "groupes": [
+    {
+      "nom": "Avant",
+      "fiches": [
+        "03-apps/rythme-et-passage-au-date",
+        "04-dates/premier-date"
+      ]
+    },
+    {
+      "nom": "Pendant",
+      "fiches": [
+        "04-dates/attitude-pendant-le-date",
+        "04-dates/consentement",
+        "04-dates/lire-les-signaux"
+      ]
+    },
+    {
+      "nom": "Après",
+      "fiches": [
+        "04-dates/conclure-et-donner-suite",
+        "04-dates/gerer-un-refus",
+        "05-soi/gerer-le-rejet"
+      ]
+    }
+  ]
+}

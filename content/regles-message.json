@@ -1,0 +1,351 @@
+[
+  {
+    "id": "message-generique",
+    "contextes": [
+      "premier-message"
+    ],
+    "gravite": "alerte",
+    "conseil": "Une salutation seule n'offre aucune matière pour répondre : ancre ton message sur un détail précis du profil.",
+    "detecteur": {
+      "type": "salutation-seule",
+      "mots": [
+        "salut",
+        "hey",
+        "hello",
+        "coucou",
+        "bonjour",
+        "bonsoir",
+        "cc",
+        "slt",
+        "yo",
+        "ca",
+        "va",
+        "hi"
+      ]
+    },
+    "source": {
+      "fiche": "03-apps/premiers-messages",
+      "section": "À éviter",
+      "extrait": "Envoyer un banal « Salut », « Hey » ou « Ça va ? » sans contenu"
+    }
+  },
+  {
+    "id": "trop-long",
+    "contextes": [
+      "premier-message"
+    ],
+    "gravite": "conseil",
+    "conseil": "Un long message intimide : vise 1 ou 2 phrases.",
+    "detecteur": {
+      "type": "longueur",
+      "conseil_mots": 25,
+      "conseil_phrases": 2,
+      "alerte_mots": 60
+    },
+    "params": {
+      "derive_de": "1 ou 2 phrases (environ 10 mots)"
+    },
+    "source": {
+      "fiche": "03-apps/premiers-messages",
+      "section": "À faire",
+      "extrait": "Limiter la structure du message à 1 ou 2 phrases (environ 10 mots)"
+    }
+  },
+  {
+    "id": "sans-question",
+    "contextes": [
+      "premier-message",
+      "conversation"
+    ],
+    "gravite": "conseil",
+    "conseil": "Termine par une question ouverte simple pour faciliter la réponse.",
+    "detecteur": {
+      "type": "sans-question"
+    },
+    "source": {
+      "fiche": "03-apps/premiers-messages",
+      "section": "À faire",
+      "extrait": "Terminer systématiquement par une question ouverte simple à répondre"
+    }
+  },
+  {
+    "id": "questions-fermees",
+    "contextes": [
+      "conversation"
+    ],
+    "gravite": "conseil",
+    "conseil": "Que des questions fermées : essaie une question ouverte (comment, pourquoi, raconte…).",
+    "detecteur": {
+      "type": "questions-fermees",
+      "debuts": [
+        "est-ce que",
+        "est-ce qu",
+        "tu es",
+        "t'es",
+        "as-tu",
+        "es-tu",
+        "tu as",
+        "t'as",
+        "tu veux",
+        "tu aimes",
+        "tu vas"
+      ],
+      "ouverts": [
+        "comment",
+        "qu'est-ce",
+        "quel",
+        "pourquoi",
+        "raconte",
+        "quoi"
+      ]
+    },
+    "source": {
+      "fiche": "02-communication/questions-ouvertes",
+      "section": "À éviter",
+      "extrait": "Abuser des questions fermées prématurées"
+    }
+  },
+  {
+    "id": "compliment-physique",
+    "contextes": [
+      "premier-message"
+    ],
+    "gravite": "conseil",
+    "conseil": "Un compliment centré sur le physique donne peu de matière : appuie-toi sur un détail du profil.",
+    "detecteur": {
+      "type": "motifs",
+      "motifs": [
+        "\\b(belle|beau|jolie|jolis|mignon|mignonne|canon|sexy|magnifique|splendide|superbe physique)\\b",
+        "tes yeux",
+        "ton corps",
+        "ton sourire"
+      ]
+    },
+    "source": {
+      "fiche": "03-apps/premiers-messages",
+      "section": "À éviter",
+      "extrait": "Adresser un compliment uniquement axé sur l'apparence physique"
+    }
+  },
+  {
+    "id": "intrusif-trop-tot",
+    "contextes": [
+      "premier-message",
+      "conversation"
+    ],
+    "gravite": "alerte",
+    "conseil": "Question trop personnelle trop tôt : laisse la confiance s'installer avant.",
+    "detecteur": {
+      "type": "motifs",
+      "motifs": [
+        "\\bton ex\\b",
+        "tu gagnes combien",
+        "ton salaire",
+        "\\bsexe\\b",
+        "\\bcoucher\\b",
+        "\\bnudes?\\b",
+        "ton adresse"
+      ]
+    },
+    "source": {
+      "fiche": "03-apps/entretenir-la-conversation",
+      "section": "À éviter",
+      "extrait": "Poser des questions intrusives ou franchir les limites personnelles trop tôt"
+    }
+  },
+  {
+    "id": "copier-coller",
+    "contextes": [
+      "premier-message"
+    ],
+    "gravite": "alerte",
+    "conseil": "Ce message a déjà été envoyé à une autre personne : personnalise-le.",
+    "detecteur": {
+      "type": "copier-coller"
+    },
+    "source": {
+      "fiche": "03-apps/premiers-messages",
+      "section": "À éviter",
+      "extrait": "Utiliser un message générique copier-coller envoyé en masse"
+    }
+  },
+  {
+    "id": "pression",
+    "contextes": [
+      "tous"
+    ],
+    "gravite": "alerte",
+    "conseil": "Ce message met la pression pour obtenir une réponse : laisse du temps et de l'espace.",
+    "detecteur": {
+      "type": "motifs",
+      "motifs": [
+        "pourquoi tu (ne |n')?(me )?reponds? (pas|plus)",
+        "tu m'ignores",
+        "t'es la ?\\?",
+        "j'attends ta reponse",
+        "(^|[.!?]\\s*)reponds(-moi)?\\b",
+        "[?!]{3,}"
+      ]
+    },
+    "source": {
+      "fiche": "04-dates/gerer-un-refus",
+      "section": "À éviter",
+      "extrait": "Relancer de manière répétée ou réclamer des explications détaillées"
+    }
+  },
+  {
+    "id": "relances-sans-reponse",
+    "contextes": [
+      "conversation",
+      "apres-date"
+    ],
+    "gravite": "alerte",
+    "conseil": "Tu as déjà écrit plusieurs fois sans réponse : une relance de plus risque de ressembler à de la pression.",
+    "detecteur": {
+      "type": "relances",
+      "seuil": 2
+    },
+    "params": {
+      "derive_de": "Relancer de manière répétée"
+    },
+    "source": {
+      "fiche": "04-dates/gerer-un-refus",
+      "section": "À éviter",
+      "extrait": "Relancer de manière répétée ou réclamer des explications détaillées"
+    }
+  },
+  {
+    "id": "amertume",
+    "contextes": [
+      "tous"
+    ],
+    "gravite": "alerte",
+    "conseil": "Évite l'amertume ou la culpabilisation : remercie et clos poliment.",
+    "detecteur": {
+      "type": "motifs",
+      "motifs": [
+        "dommage pour toi",
+        "tu le regretteras",
+        "t'es comme (toutes|tous)",
+        "de toute facon",
+        "\\b(connard|connasse|salope|pute|ordure|pauvre type)\\b"
+      ]
+    },
+    "source": {
+      "fiche": "04-dates/gerer-un-refus",
+      "section": "À éviter",
+      "extrait": "Répondre par de l'amertume, de l'agressivité ou de la culpabilisation"
+    }
+  },
+  {
+    "id": "negociation-refus",
+    "contextes": [
+      "refus-recu"
+    ],
+    "gravite": "alerte",
+    "conseil": "Un refus s'accepte tel quel : pas de négociation ni de demande d'explication.",
+    "detecteur": {
+      "type": "motifs",
+      "motifs": [
+        "\\bpourquoi\\b",
+        "\\bmais\\b",
+        "donne-moi une chance",
+        "on pourrait quand meme"
+      ]
+    },
+    "source": {
+      "fiche": "04-dates/gerer-un-refus",
+      "section": "À faire",
+      "extrait": "Accepter la décision immédiatement sans chercher à négocier"
+    }
+  },
+  {
+    "id": "insistance-consentement",
+    "contextes": [
+      "apres-date",
+      "conversation"
+    ],
+    "gravite": "alerte",
+    "conseil": "Insister ou culpabiliser n'est pas du consentement : un non, un silence ou une hésitation = on s'arrête.",
+    "detecteur": {
+      "type": "motifs",
+      "motifs": [
+        "\\ballez\\b",
+        "juste un",
+        "fais pas ta",
+        "te fais pas prier",
+        "tu l'as deja fait",
+        "t'avais dit oui"
+      ]
+    },
+    "source": {
+      "fiche": "04-dates/consentement",
+      "section": "À éviter",
+      "extrait": "Exercer une quelconque forme de pression, d'insistance ou de culpabilisation"
+    }
+  },
+  {
+    "id": "generalisation",
+    "contextes": [
+      "tension"
+    ],
+    "gravite": "conseil",
+    "conseil": "Évite « toujours », « jamais » et les jugements sur la personne : décris un fait précis.",
+    "detecteur": {
+      "type": "motifs",
+      "motifs": [
+        "\\btoujours\\b",
+        "\\bjamais\\b",
+        "tu es (nul|nulle|irresponsable|egoiste|con|conne|bete)"
+      ]
+    },
+    "source": {
+      "fiche": "02-communication/cnv",
+      "section": "À éviter",
+      "extrait": "Utiliser des jugements, des reproches ou des généralisations"
+    }
+  },
+  {
+    "id": "obligation",
+    "contextes": [
+      "tension"
+    ],
+    "gravite": "conseil",
+    "conseil": "Remplace « tu dois » par une demande à laquelle l'autre peut répondre oui ou non.",
+    "detecteur": {
+      "type": "motifs",
+      "motifs": [
+        "tu dois",
+        "il faut que tu",
+        "t'as pas le choix",
+        "tu n'as pas le choix"
+      ]
+    },
+    "source": {
+      "fiche": "02-communication/cnv",
+      "section": "À éviter",
+      "extrait": "Utiliser un langage d'obligation ou de déni de choix"
+    }
+  },
+  {
+    "id": "desequilibre",
+    "contextes": [
+      "conversation"
+    ],
+    "gravite": "conseil",
+    "conseil": "Ton message est bien plus long que le dernier reçu : équilibre le volume d'échange.",
+    "detecteur": {
+      "type": "desequilibre",
+      "ratio": 3,
+      "min_mots": 40
+    },
+    "params": {
+      "derive_de": "Équilibrer le volume de messages"
+    },
+    "source": {
+      "fiche": "03-apps/entretenir-la-conversation",
+      "section": "À faire",
+      "extrait": "Équilibrer le volume de messages et la longueur des réponses"
+    }
+  }
+]
